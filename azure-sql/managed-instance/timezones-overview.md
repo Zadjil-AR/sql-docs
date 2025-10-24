@@ -185,7 +185,7 @@ Using the same time zone across a primary and secondary instance in a failover g
 | Mauritius Standard Time | (UTC+04:00) Port Louis |
 | Saratov Standard Time | (UTC+04:00) Saratov |
 | Georgian Standard Time | (UTC+04:00) Tbilisi |
-| Volgograd Standard Time | (UTC+04:00) Volgograd |
+| Volgograd Standard Time | (UTC+03:00) Volgograd |
 | Caucasus Standard Time | (UTC+04:00) Yerevan |
 | Afghanistan Standard Time | (UTC+04:30) Kabul |
 | West Asia Standard Time | (UTC+05:00) Ashgabat, Tashkent |
